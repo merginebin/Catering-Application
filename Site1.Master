@@ -1,0 +1,33 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site1.master.cs" Inherits="CateringApp.Site1" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+    <style>
+        .site-footer{
+            margin-top:50px;
+        }
+    </style>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <header class="site-header">
+            <div class="logo">
+            <!-- Put your logo image in /Images/logo.png or change ImageUrl -->
+            <asp:Image ID="LogoImage" runat="server" ImageUrl="~/Images/new.jpg" AlternateText="Catering Co." CssClass="logo-img" />
+            </div>
+            </header>
+        <div class="content">
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+        <footer class="site-footer" >
+          &copy; <% = DateTime.Now.Year %> Catering Co. All rights reserved.
+            </footer>
+    </form>
+</body>
+</html>
